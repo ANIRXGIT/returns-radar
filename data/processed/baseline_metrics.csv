@@ -1,0 +1,113 @@
+dimension,segment_key,parent_group,baseline_start_date,baseline_end_date,observation_window_days,mature_delivered_items,returned_in_window,completed_returns_in_window,open_returns_in_window,baseline_return_rate_pct,benchmark_rate_pct,diff_vs_benchmark_pp,peer_delivered_items,peer_returned_in_window,sample_size_status,reliable_for_comparison
+platform,ALL_PLATFORM,,2026-09-04,2026-10-09,30,3438,509,461.0,48.0,14.81,14.81,0.0,,,Sufficient Sample,True
+brand,Aarambh Apparel,Private Label,2026-09-04,2026-10-09,30,384,76,68.0,8.0,19.79,14.81,4.99,,,Sufficient Sample,True
+brand,SolStride,Wholesale / Retail,2026-09-04,2026-10-09,30,475,85,77.0,8.0,17.89,14.81,3.09,,,Sufficient Sample,True
+brand,KalaWeave,Licensed Brand,2026-09-04,2026-10-09,30,384,64,62.0,2.0,16.67,14.81,1.86,,,Sufficient Sample,True
+brand,SaffronDrape,Licensed Brand,2026-09-04,2026-10-09,30,341,56,46.0,10.0,16.42,14.81,1.62,,,Sufficient Sample,True
+brand,MonsoonCraft,Wholesale / Retail,2026-09-04,2026-10-09,30,316,45,41.0,4.0,14.24,14.81,-0.56,,,Sufficient Sample,True
+brand,UrbanPebble,Marketplace,2026-09-04,2026-10-09,30,295,41,38.0,3.0,13.9,14.81,-0.91,,,Sufficient Sample,True
+brand,TerraLuxe,Private Label,2026-09-04,2026-10-09,30,234,31,28.0,3.0,13.25,14.81,-1.56,,,Sufficient Sample,True
+brand,VerveThread,Marketplace,2026-09-04,2026-10-09,30,390,44,41.0,3.0,11.28,14.81,-3.52,,,Sufficient Sample,True
+brand,NorthLoom,Private Label,2026-09-04,2026-10-09,30,343,38,31.0,7.0,11.08,14.81,-3.73,,,Sufficient Sample,True
+brand,PulseFit,Marketplace,2026-09-04,2026-10-09,30,276,29,29.0,0.0,10.51,14.81,-4.3,,,Sufficient Sample,True
+business_type,Licensed Brand,,2026-09-04,2026-10-09,30,725,120,108.0,12.0,16.55,14.81,1.75,,,Sufficient Sample,True
+business_type,Wholesale / Retail,,2026-09-04,2026-10-09,30,791,130,118.0,12.0,16.43,14.81,1.63,,,Sufficient Sample,True
+business_type,Private Label,,2026-09-04,2026-10-09,30,961,145,127.0,18.0,15.09,14.81,0.28,,,Sufficient Sample,True
+business_type,Marketplace,,2026-09-04,2026-10-09,30,961,114,108.0,6.0,11.86,14.81,-2.94,,,Sufficient Sample,True
+category,Footwear,,2026-09-04,2026-10-09,30,475,85,77.0,8.0,17.89,14.81,3.09,,,Sufficient Sample,True
+category,Ethnic Wear,,2026-09-04,2026-10-09,30,725,120,108.0,12.0,16.55,14.81,1.75,,,Sufficient Sample,True
+category,Apparel,,2026-09-04,2026-10-09,30,727,114,99.0,15.0,15.68,14.81,0.88,,,Sufficient Sample,True
+category,Outerwear,,2026-09-04,2026-10-09,30,316,45,41.0,4.0,14.24,14.81,-0.56,,,Sufficient Sample,True
+category,Kids Wear,,2026-09-04,2026-10-09,30,295,41,38.0,3.0,13.9,14.81,-0.91,,,Sufficient Sample,True
+category,Accessories,,2026-09-04,2026-10-09,30,234,31,28.0,3.0,13.25,14.81,-1.56,,,Sufficient Sample,True
+category,Activewear,,2026-09-04,2026-10-09,30,666,73,70.0,3.0,10.96,14.81,-3.84,,,Sufficient Sample,True
+sku,SKU-AAR-006,Aarambh Apparel,2026-09-04,2026-10-09,30,48,12,10.0,2.0,25.0,14.81,10.19,,,Sufficient Sample,True
+sku,SKU-SFD-008,SaffronDrape,2026-09-04,2026-10-09,30,37,9,7.0,2.0,24.32,14.81,9.52,,,Sufficient Sample,True
+sku,SKU-KLW-007,KalaWeave,2026-09-04,2026-10-09,30,54,13,13.0,0.0,24.07,14.81,9.27,,,Sufficient Sample,True
+sku,SKU-SLS-005,SolStride,2026-09-04,2026-10-09,30,73,17,15.0,2.0,23.29,14.81,8.48,,,Sufficient Sample,True
+sku,SKU-AAR-003,Aarambh Apparel,2026-09-04,2026-10-09,30,44,10,9.0,1.0,22.73,14.81,7.92,,,Sufficient Sample,True
+sku,SKU-SLS-003,SolStride,2026-09-04,2026-10-09,30,53,12,10.0,2.0,22.64,14.81,7.84,,,Sufficient Sample,True
+sku,SKU-AAR-008,Aarambh Apparel,2026-09-04,2026-10-09,30,45,10,8.0,2.0,22.22,14.81,7.42,,,Sufficient Sample,True
+sku,SKU-AAR-004,Aarambh Apparel,2026-09-04,2026-10-09,30,46,10,10.0,0.0,21.74,14.81,6.93,,,Sufficient Sample,True
+sku,SKU-MNC-003,MonsoonCraft,2026-09-04,2026-10-09,30,28,6,5.0,1.0,21.43,14.81,6.62,,,Insufficient Sample,False
+sku,SKU-SFD-001,SaffronDrape,2026-09-04,2026-10-09,30,39,8,8.0,0.0,20.51,14.81,5.71,,,Sufficient Sample,True
+sku,SKU-UPB-004,UrbanPebble,2026-09-04,2026-10-09,30,39,8,8.0,0.0,20.51,14.81,5.71,,,Sufficient Sample,True
+sku,SKU-AAR-002,Aarambh Apparel,2026-09-04,2026-10-09,30,54,11,11.0,0.0,20.37,14.81,5.57,,,Sufficient Sample,True
+sku,SKU-KLW-005,KalaWeave,2026-09-04,2026-10-09,30,45,9,9.0,0.0,20.0,14.81,5.19,,,Sufficient Sample,True
+sku,SKU-MNC-006,MonsoonCraft,2026-09-04,2026-10-09,30,35,7,7.0,0.0,20.0,14.81,5.19,,,Sufficient Sample,True
+sku,SKU-SLS-001,SolStride,2026-09-04,2026-10-09,30,60,12,9.0,3.0,20.0,14.81,5.19,,,Sufficient Sample,True
+sku,SKU-TRL-003,TerraLuxe,2026-09-04,2026-10-09,30,30,6,6.0,0.0,20.0,14.81,5.19,,,Sufficient Sample,True
+sku,SKU-SLS-007,SolStride,2026-09-04,2026-10-09,30,67,13,12.0,1.0,19.4,14.81,4.6,,,Sufficient Sample,True
+sku,SKU-UPB-001,UrbanPebble,2026-09-04,2026-10-09,30,31,6,6.0,0.0,19.35,14.81,4.55,,,Sufficient Sample,True
+sku,SKU-SFD-003,SaffronDrape,2026-09-04,2026-10-09,30,48,9,8.0,1.0,18.75,14.81,3.94,,,Sufficient Sample,True
+sku,SKU-SFD-004,SaffronDrape,2026-09-04,2026-10-09,30,48,9,7.0,2.0,18.75,14.81,3.94,,,Sufficient Sample,True
+sku,SKU-UPB-007,UrbanPebble,2026-09-04,2026-10-09,30,33,6,5.0,1.0,18.18,14.81,3.38,,,Sufficient Sample,True
+sku,SKU-VRT-001,VerveThread,2026-09-04,2026-10-09,30,55,10,8.0,2.0,18.18,14.81,3.38,,,Sufficient Sample,True
+sku,SKU-TRL-001,TerraLuxe,2026-09-04,2026-10-09,30,28,5,3.0,2.0,17.86,14.81,3.05,,,Insufficient Sample,False
+sku,SKU-MNC-005,MonsoonCraft,2026-09-04,2026-10-09,30,41,7,7.0,0.0,17.07,14.81,2.27,,,Sufficient Sample,True
+sku,SKU-KLW-008,KalaWeave,2026-09-04,2026-10-09,30,47,8,8.0,0.0,17.02,14.81,2.22,,,Sufficient Sample,True
+sku,SKU-SFD-005,SaffronDrape,2026-09-04,2026-10-09,30,47,8,6.0,2.0,17.02,14.81,2.22,,,Sufficient Sample,True
+sku,SKU-SLS-002,SolStride,2026-09-04,2026-10-09,30,53,9,9.0,0.0,16.98,14.81,2.18,,,Sufficient Sample,True
+sku,SKU-KLW-003,KalaWeave,2026-09-04,2026-10-09,30,36,6,5.0,1.0,16.67,14.81,1.86,,,Sufficient Sample,True
+sku,SKU-SFD-006,SaffronDrape,2026-09-04,2026-10-09,30,42,7,6.0,1.0,16.67,14.81,1.86,,,Sufficient Sample,True
+sku,SKU-AAR-005,Aarambh Apparel,2026-09-04,2026-10-09,30,62,10,9.0,1.0,16.13,14.81,1.32,,,Sufficient Sample,True
+sku,SKU-AAR-007,Aarambh Apparel,2026-09-04,2026-10-09,30,38,6,6.0,0.0,15.79,14.81,0.98,,,Sufficient Sample,True
+sku,SKU-MNC-001,MonsoonCraft,2026-09-04,2026-10-09,30,51,8,7.0,1.0,15.69,14.81,0.88,,,Sufficient Sample,True
+sku,SKU-KLW-004,KalaWeave,2026-09-04,2026-10-09,30,45,7,7.0,0.0,15.56,14.81,0.75,,,Sufficient Sample,True
+sku,SKU-SLS-006,SolStride,2026-09-04,2026-10-09,30,53,8,8.0,0.0,15.09,14.81,0.29,,,Sufficient Sample,True
+sku,SKU-AAR-001,Aarambh Apparel,2026-09-04,2026-10-09,30,47,7,5.0,2.0,14.89,14.81,0.09,,,Sufficient Sample,True
+sku,SKU-NLM-003,NorthLoom,2026-09-04,2026-10-09,30,41,6,6.0,0.0,14.63,14.81,-0.17,,,Sufficient Sample,True
+sku,SKU-VRT-002,VerveThread,2026-09-04,2026-10-09,30,62,9,9.0,0.0,14.52,14.81,-0.29,,,Sufficient Sample,True
+sku,SKU-KLW-002,KalaWeave,2026-09-04,2026-10-09,30,56,8,7.0,1.0,14.29,14.81,-0.52,,,Sufficient Sample,True
+sku,SKU-TRL-002,TerraLuxe,2026-09-04,2026-10-09,30,28,4,4.0,0.0,14.29,14.81,-0.52,,,Insufficient Sample,False
+sku,SKU-SLS-008,SolStride,2026-09-04,2026-10-09,30,50,7,7.0,0.0,14.0,14.81,-0.81,,,Sufficient Sample,True
+sku,SKU-UPB-002,UrbanPebble,2026-09-04,2026-10-09,30,43,6,5.0,1.0,13.95,14.81,-0.85,,,Sufficient Sample,True
+sku,SKU-PLF-003,PulseFit,2026-09-04,2026-10-09,30,36,5,5.0,0.0,13.89,14.81,-0.92,,,Sufficient Sample,True
+sku,SKU-TRL-007,TerraLuxe,2026-09-04,2026-10-09,30,29,4,4.0,0.0,13.79,14.81,-1.01,,,Insufficient Sample,False
+sku,SKU-KLW-006,KalaWeave,2026-09-04,2026-10-09,30,51,7,7.0,0.0,13.73,14.81,-1.08,,,Sufficient Sample,True
+sku,SKU-UPB-005,UrbanPebble,2026-09-04,2026-10-09,30,44,6,6.0,0.0,13.64,14.81,-1.17,,,Sufficient Sample,True
+sku,SKU-MNC-008,MonsoonCraft,2026-09-04,2026-10-09,30,45,6,6.0,0.0,13.33,14.81,-1.47,,,Sufficient Sample,True
+sku,SKU-PLF-007,PulseFit,2026-09-04,2026-10-09,30,30,4,4.0,0.0,13.33,14.81,-1.47,,,Sufficient Sample,True
+sku,SKU-PLF-002,PulseFit,2026-09-04,2026-10-09,30,38,5,5.0,0.0,13.16,14.81,-1.65,,,Sufficient Sample,True
+sku,SKU-TRL-008,TerraLuxe,2026-09-04,2026-10-09,30,31,4,3.0,1.0,12.9,14.81,-1.9,,,Sufficient Sample,True
+sku,SKU-NLM-008,NorthLoom,2026-09-04,2026-10-09,30,47,6,4.0,2.0,12.77,14.81,-2.04,,,Sufficient Sample,True
+sku,SKU-VRT-007,VerveThread,2026-09-04,2026-10-09,30,48,6,6.0,0.0,12.5,14.81,-2.31,,,Sufficient Sample,True
+sku,SKU-PLF-005,PulseFit,2026-09-04,2026-10-09,30,33,4,4.0,0.0,12.12,14.81,-2.68,,,Sufficient Sample,True
+sku,SKU-KLW-001,KalaWeave,2026-09-04,2026-10-09,30,50,6,6.0,0.0,12.0,14.81,-2.81,,,Sufficient Sample,True
+sku,SKU-UPB-003,UrbanPebble,2026-09-04,2026-10-09,30,42,5,4.0,1.0,11.9,14.81,-2.9,,,Sufficient Sample,True
+sku,SKU-MNC-002,MonsoonCraft,2026-09-04,2026-10-09,30,43,5,4.0,1.0,11.63,14.81,-3.18,,,Sufficient Sample,True
+sku,SKU-NLM-002,NorthLoom,2026-09-04,2026-10-09,30,43,5,5.0,0.0,11.63,14.81,-3.18,,,Sufficient Sample,True
+sku,SKU-NLM-007,NorthLoom,2026-09-04,2026-10-09,30,43,5,3.0,2.0,11.63,14.81,-3.18,,,Sufficient Sample,True
+sku,SKU-PLF-008,PulseFit,2026-09-04,2026-10-09,30,26,3,3.0,0.0,11.54,14.81,-3.27,,,Insufficient Sample,False
+sku,SKU-UPB-006,UrbanPebble,2026-09-04,2026-10-09,30,26,3,3.0,0.0,11.54,14.81,-3.27,,,Insufficient Sample,False
+sku,SKU-VRT-005,VerveThread,2026-09-04,2026-10-09,30,44,5,5.0,0.0,11.36,14.81,-3.44,,,Sufficient Sample,True
+sku,SKU-NLM-001,NorthLoom,2026-09-04,2026-10-09,30,45,5,4.0,1.0,11.11,14.81,-3.69,,,Sufficient Sample,True
+sku,SKU-PLF-006,PulseFit,2026-09-04,2026-10-09,30,45,5,5.0,0.0,11.11,14.81,-3.69,,,Sufficient Sample,True
+sku,SKU-TRL-005,TerraLuxe,2026-09-04,2026-10-09,30,27,3,3.0,0.0,11.11,14.81,-3.69,,,Insufficient Sample,False
+sku,SKU-VRT-003,VerveThread,2026-09-04,2026-10-09,30,45,5,5.0,0.0,11.11,14.81,-3.69,,,Sufficient Sample,True
+sku,SKU-SLS-004,SolStride,2026-09-04,2026-10-09,30,66,7,7.0,0.0,10.61,14.81,-4.2,,,Sufficient Sample,True
+sku,SKU-MNC-007,MonsoonCraft,2026-09-04,2026-10-09,30,39,4,3.0,1.0,10.26,14.81,-4.55,,,Sufficient Sample,True
+sku,SKU-SFD-002,SaffronDrape,2026-09-04,2026-10-09,30,39,4,2.0,2.0,10.26,14.81,-4.55,,,Sufficient Sample,True
+sku,SKU-NLM-004,NorthLoom,2026-09-04,2026-10-09,30,42,4,3.0,1.0,9.52,14.81,-5.28,,,Sufficient Sample,True
+sku,SKU-TRL-004,TerraLuxe,2026-09-04,2026-10-09,30,32,3,3.0,0.0,9.38,14.81,-5.43,,,Sufficient Sample,True
+sku,SKU-VRT-006,VerveThread,2026-09-04,2026-10-09,30,44,4,3.0,1.0,9.09,14.81,-5.71,,,Sufficient Sample,True
+sku,SKU-NLM-005,NorthLoom,2026-09-04,2026-10-09,30,45,4,4.0,0.0,8.89,14.81,-5.92,,,Sufficient Sample,True
+sku,SKU-NLM-006,NorthLoom,2026-09-04,2026-10-09,30,37,3,2.0,1.0,8.11,14.81,-6.7,,,Sufficient Sample,True
+sku,SKU-TRL-006,TerraLuxe,2026-09-04,2026-10-09,30,29,2,2.0,0.0,6.9,14.81,-7.91,,,Insufficient Sample,False
+sku,SKU-PLF-001,PulseFit,2026-09-04,2026-10-09,30,30,2,2.0,0.0,6.67,14.81,-8.14,,,Sufficient Sample,True
+sku,SKU-VRT-008,VerveThread,2026-09-04,2026-10-09,30,46,3,3.0,0.0,6.52,14.81,-8.28,,,Sufficient Sample,True
+sku,SKU-MNC-004,MonsoonCraft,2026-09-04,2026-10-09,30,34,2,2.0,0.0,5.88,14.81,-8.92,,,Sufficient Sample,True
+sku,SKU-SFD-007,SaffronDrape,2026-09-04,2026-10-09,30,41,2,2.0,0.0,4.88,14.81,-9.93,,,Sufficient Sample,True
+sku,SKU-VRT-004,VerveThread,2026-09-04,2026-10-09,30,46,2,2.0,0.0,4.35,14.81,-10.46,,,Sufficient Sample,True
+sku,SKU-UPB-008,UrbanPebble,2026-09-04,2026-10-09,30,37,1,1.0,0.0,2.7,14.81,-12.1,,,Sufficient Sample,True
+sku,SKU-PLF-004,PulseFit,2026-09-04,2026-10-09,30,38,1,1.0,0.0,2.63,14.81,-12.17,,,Sufficient Sample,True
+peer_group,KalaWeave,Licensed Brand,2026-09-04,2026-10-09,30,384,64,,,16.67,16.42,0.24,341.0,56.0,Sufficient Sample,True
+peer_group,SaffronDrape,Licensed Brand,2026-09-04,2026-10-09,30,341,56,,,16.42,16.67,-0.24,384.0,64.0,Sufficient Sample,True
+peer_group,PulseFit,Marketplace,2026-09-04,2026-10-09,30,276,29,,,10.51,12.41,-1.9,685.0,85.0,Sufficient Sample,True
+peer_group,UrbanPebble,Marketplace,2026-09-04,2026-10-09,30,295,41,,,13.9,10.96,2.94,666.0,73.0,Sufficient Sample,True
+peer_group,VerveThread,Marketplace,2026-09-04,2026-10-09,30,390,44,,,11.28,12.26,-0.98,571.0,70.0,Sufficient Sample,True
+peer_group,Aarambh Apparel,Private Label,2026-09-04,2026-10-09,30,384,76,,,19.79,11.96,7.83,577.0,69.0,Sufficient Sample,True
+peer_group,NorthLoom,Private Label,2026-09-04,2026-10-09,30,343,38,,,11.08,17.31,-6.24,618.0,107.0,Sufficient Sample,True
+peer_group,TerraLuxe,Private Label,2026-09-04,2026-10-09,30,234,31,,,13.25,15.68,-2.43,727.0,114.0,Sufficient Sample,True
+peer_group,MonsoonCraft,Wholesale / Retail,2026-09-04,2026-10-09,30,316,45,,,14.24,17.89,-3.65,475.0,85.0,Sufficient Sample,True
+peer_group,SolStride,Wholesale / Retail,2026-09-04,2026-10-09,30,475,85,,,17.89,14.24,3.65,316.0,45.0,Sufficient Sample,True

@@ -1,0 +1,9 @@
+# Returns Radar — Python Dependencies
+# Create and activate a project-local virtual environment (.venv) before installing.
+
+pandas
+numpy
+matplotlib
+jupyter
+pytest
+openpyxl

@@ -1,0 +1,90 @@
+action_id,issue_id,brand,affected_segment,intervention_effective_date,measurement_status,pre_period_start,pre_period_end,pre_delivered_items,pre_returned_items,pre_completed_returns,pre_open_returns,pre_return_rate_pct,post_period_start,post_period_end,post_delivered_items,post_returned_items,post_completed_returns,post_open_returns,post_return_rate_pct,absolute_change_pp,relative_change_pct,relative_reduction_pct,sample_size_status,attribution_status,data_as_of_date
+ACT-0001,ISSUE-0001,VerveThread,VerveThread | WH-BLR-02,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0002,ISSUE-0002,SolStride,SolStride | WH-DEL-01,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0003,ISSUE-0003,SolStride,SolStride | Jaipur,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0004,ISSUE-0004,SolStride,SolStride | Lucknow,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0005,ISSUE-0005,VerveThread,VerveThread,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0006,ISSUE-0006,,Activewear,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0007,ISSUE-0007,,WH-BLR-02,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0008,ISSUE-0008,SolStride,SolStride | 226010,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0009,ISSUE-0009,KalaWeave,KalaWeave | SKU-KLW-001,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0010,ISSUE-0010,VerveThread,VerveThread | SKU-VRT-003,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0011,ISSUE-0011,VerveThread,VerveThread | Hyderabad,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0012,ISSUE-0012,SolStride,SolStride | 302015,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0013,ISSUE-0013,SolStride,SolStride | 302021,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0014,ISSUE-0014,Aarambh Apparel,Aarambh Apparel | Ahmedabad,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0015,ISSUE-0015,KalaWeave,KalaWeave | SKU-KLW-002,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0016,ISSUE-0016,KalaWeave,KalaWeave | Chennai,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0017,ISSUE-0017,VerveThread,VerveThread | Kochi,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0018,ISSUE-0018,VerveThread,VerveThread | SKU-VRT-004,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0019,ISSUE-0019,,682016,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0020,ISSUE-0020,SolStride,SolStride | SKU-SLS-004,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0021,ISSUE-0021,Aarambh Apparel,Aarambh Apparel | WH-KOL-01,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0022,ISSUE-0022,,226010,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0023,ISSUE-0023,NorthLoom,NorthLoom | WH-BLR-02,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0024,ISSUE-0024,Aarambh Apparel,Aarambh Apparel | WH-MUM-01,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0025,ISSUE-0025,,Ahmedabad,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0026,ISSUE-0026,KalaWeave,KalaWeave | WH-MUM-01,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0027,ISSUE-0027,,Marketplace,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0028,ISSUE-0028,Aarambh Apparel,Aarambh Apparel | SKU-AAR-003,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0029,ISSUE-0029,Aarambh Apparel,Aarambh Apparel | SKU-AAR-001,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0030,ISSUE-0030,SolStride,SolStride | 226016,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0031,ISSUE-0031,SaffronDrape,SaffronDrape | SKU-SFD-007,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0032,ISSUE-0032,PulseFit,PulseFit | SKU-PLF-004,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0033,ISSUE-0033,Aarambh Apparel,Aarambh Apparel | SKU-AAR-002,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0034,ISSUE-0034,Aarambh Apparel,Aarambh Apparel | Lucknow,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0035,ISSUE-0035,,380001,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0036,ISSUE-0036,VerveThread,VerveThread | SKU-VRT-001,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0037,ISSUE-0037,VerveThread,VerveThread | SKU-VRT-005,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0038,ISSUE-0038,MonsoonCraft,MonsoonCraft | SKU-MNC-004,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0039,ISSUE-0039,SaffronDrape,SaffronDrape | Ahmedabad,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0040,ISSUE-0040,,682030,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0041,ISSUE-0041,PulseFit,PulseFit | SKU-PLF-007,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0042,ISSUE-0042,SaffronDrape,SaffronDrape | SKU-SFD-005,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0043,ISSUE-0043,Aarambh Apparel,Aarambh Apparel | Kolkata,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0044,ISSUE-0044,Aarambh Apparel,Aarambh Apparel | 400001,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0045,ISSUE-0045,,600097,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0046,ISSUE-0046,VerveThread,VerveThread | Chennai,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0047,ISSUE-0047,,380009,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0048,ISSUE-0048,VerveThread,VerveThread | SKU-VRT-008,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0049,ISSUE-0049,PulseFit,PulseFit | SKU-PLF-002,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0050,ISSUE-0050,,781005,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0051,ISSUE-0051,,302021,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0052,ISSUE-0052,NorthLoom,NorthLoom | Chennai,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0053,ISSUE-0053,SolStride,SolStride | SKU-SLS-006,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0054,ISSUE-0054,VerveThread,VerveThread | Ahmedabad,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0055,ISSUE-0055,VerveThread,VerveThread | Mumbai,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0056,ISSUE-0056,SolStride,SolStride | SKU-SLS-008,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0057,ISSUE-0057,MonsoonCraft,MonsoonCraft | WH-BLR-02,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0058,ISSUE-0058,KalaWeave,KalaWeave | WH-BLR-02,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0059,ISSUE-0061,NorthLoom,NorthLoom | SKU-NLM-008,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0060,ISSUE-0062,VerveThread,VerveThread | Pune,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0061,ISSUE-0063,PulseFit,PulseFit | SKU-PLF-001,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0062,ISSUE-0068,SolStride,SolStride | WH-KOL-01,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0063,ISSUE-0069,PulseFit,PulseFit | Bengaluru,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0064,ISSUE-0070,,302015,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0065,ISSUE-0072,KalaWeave,KalaWeave | Mumbai,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0066,ISSUE-0074,MonsoonCraft,MonsoonCraft | SKU-MNC-008,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0067,ISSUE-0075,VerveThread,VerveThread | SKU-VRT-006,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0068,ISSUE-0076,NorthLoom,NorthLoom | SKU-NLM-004,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0069,ISSUE-0077,Aarambh Apparel,Aarambh Apparel | Mumbai,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0070,ISSUE-0079,NorthLoom,NorthLoom | SKU-NLM-007,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0071,ISSUE-0080,,Kochi,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0072,ISSUE-0081,,600001,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0073,ISSUE-0083,Aarambh Apparel,Aarambh Apparel | Bengaluru,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0074,ISSUE-0085,NorthLoom,NorthLoom | SKU-NLM-001,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0075,ISSUE-0086,NorthLoom,NorthLoom | SKU-NLM-006,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0076,ISSUE-0087,,Lucknow,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0077,ISSUE-0089,,Chennai,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0078,ISSUE-0095,NorthLoom,NorthLoom,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0079,ISSUE-0096,,560102,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0080,ISSUE-0097,Aarambh Apparel,Aarambh Apparel | WH-BLR-01,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0081,ISSUE-0098,PulseFit,PulseFit | WH-BLR-01,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0082,ISSUE-0100,PulseFit,PulseFit,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0083,ISSUE-0101,,700001,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0084,ISSUE-0102,SolStride,SolStride | Bengaluru,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0085,ISSUE-0106,,700091,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0086,ISSUE-0108,,500001,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0087,ISSUE-0110,,Jaipur,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0088,ISSUE-0111,SolStride,SolStride | SKU-SLS-001,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30
+ACT-0089,ISSUE-0112,,560001,,Awaiting Approval,,,,,,,,,,,,,,,,,,Not Evaluated,Not Applicable,2026-12-30

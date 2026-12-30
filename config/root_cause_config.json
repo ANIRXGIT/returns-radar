@@ -1,0 +1,25 @@
+{
+    "include_signal_only_findings": true,
+    "minimum_sample_size": 30,
+    "supplemental_parent_benchmark_min_n": 100,
+    "excess_return_partition_note": "Never sum excess returns across overlapping dimensions (brand, sku, warehouse, city).",
+    "evidence_strength_rules": {
+        "strong": {
+            "min_current_n": 50,
+            "min_baseline_n": 30,
+            "min_diff_pp": 5.0,
+            "min_reason_share_pct": 35.0,
+            "min_z_score": 2.0,
+            "min_positive_excess": 5.0
+        },
+        "moderate": {
+            "min_current_n": 30,
+            "min_baseline_n": 30,
+            "min_diff_pp": 3.0,
+            "min_reason_share_pct": 25.0,
+            "min_positive_excess": 2.0
+        }
+    },
+    "return_observation_window_days": "FROM_DATABASE_METADATA",
+    "confirmed_root_cause_policy": "Unverified (requires independent operational evidence)"
+}

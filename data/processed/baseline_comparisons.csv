@@ -1,0 +1,103 @@
+dimension,segment_key,parent_group,baseline_delivered_items,baseline_returned_in_window,baseline_return_rate_pct,baseline_sample_status,post_delivered_items,post_returned_in_window,post_completed_returns_in_window,post_open_returns_in_window,post_return_rate_pct,post_sample_status,diff_pp,relative_change_pct
+platform,ALL_PLATFORM,,3438,509,14.81,Sufficient Sample,5070,840,730,110,16.57,Sufficient Sample,1.76,11.91
+brand,Aarambh Apparel,Private Label,384,76,19.79,Sufficient Sample,566,109,92,17,19.26,Sufficient Sample,-0.53,-2.7
+brand,KalaWeave,Licensed Brand,384,64,16.67,Sufficient Sample,572,104,86,18,18.18,Sufficient Sample,1.52,9.09
+brand,MonsoonCraft,Wholesale / Retail,316,45,14.24,Sufficient Sample,420,60,50,10,14.29,Sufficient Sample,0.05,0.32
+brand,NorthLoom,Private Label,343,38,11.08,Sufficient Sample,501,77,72,5,15.37,Sufficient Sample,4.29,38.73
+brand,PulseFit,Marketplace,276,29,10.51,Sufficient Sample,421,61,55,6,14.49,Sufficient Sample,3.98,37.9
+brand,SaffronDrape,Licensed Brand,341,56,16.42,Sufficient Sample,502,75,65,10,14.94,Sufficient Sample,-1.48,-9.02
+brand,SolStride,Wholesale / Retail,475,85,17.89,Sufficient Sample,754,152,132,20,20.16,Sufficient Sample,2.26,12.65
+brand,TerraLuxe,Private Label,234,31,13.25,Sufficient Sample,378,40,34,6,10.58,Sufficient Sample,-2.67,-20.12
+brand,UrbanPebble,Marketplace,295,41,13.9,Sufficient Sample,418,53,48,5,12.68,Sufficient Sample,-1.22,-8.77
+brand,VerveThread,Marketplace,390,44,11.28,Sufficient Sample,538,109,96,13,20.26,Sufficient Sample,8.98,79.58
+business_type,Licensed Brand,,725,120,16.55,Sufficient Sample,1074,179,151,28,16.67,Sufficient Sample,0.11,0.69
+business_type,Marketplace,,961,114,11.86,Sufficient Sample,1377,223,199,24,16.19,Sufficient Sample,4.33,36.52
+business_type,Private Label,,961,145,15.09,Sufficient Sample,1445,226,198,28,15.64,Sufficient Sample,0.55,3.66
+business_type,Wholesale / Retail,,791,130,16.43,Sufficient Sample,1174,212,182,30,18.06,Sufficient Sample,1.62,9.88
+category,Accessories,,234,31,13.25,Sufficient Sample,378,40,34,6,10.58,Sufficient Sample,-2.67,-20.12
+category,Activewear,,666,73,10.96,Sufficient Sample,959,170,151,19,17.73,Sufficient Sample,6.77,61.73
+category,Apparel,,727,114,15.68,Sufficient Sample,1067,186,164,22,17.43,Sufficient Sample,1.75,11.17
+category,Ethnic Wear,,725,120,16.55,Sufficient Sample,1074,179,151,28,16.67,Sufficient Sample,0.11,0.69
+category,Footwear,,475,85,17.89,Sufficient Sample,754,152,132,20,20.16,Sufficient Sample,2.26,12.65
+category,Kids Wear,,295,41,13.9,Sufficient Sample,418,53,48,5,12.68,Sufficient Sample,-1.22,-8.77
+category,Outerwear,,316,45,14.24,Sufficient Sample,420,60,50,10,14.29,Sufficient Sample,0.05,0.32
+sku,SKU-AAR-001,Aarambh Apparel,47,7,14.89,Sufficient Sample,56,16,13,3,28.57,Sufficient Sample,13.68,91.84
+sku,SKU-AAR-002,Aarambh Apparel,54,11,20.37,Sufficient Sample,80,26,20,6,32.5,Sufficient Sample,12.13,59.55
+sku,SKU-AAR-003,Aarambh Apparel,44,10,22.73,Sufficient Sample,76,28,23,5,36.84,Sufficient Sample,14.11,62.11
+sku,SKU-AAR-004,Aarambh Apparel,46,10,21.74,Sufficient Sample,75,6,5,1,8.0,Sufficient Sample,-13.74,-63.2
+sku,SKU-AAR-005,Aarambh Apparel,62,10,16.13,Sufficient Sample,58,8,7,1,13.79,Sufficient Sample,-2.34,-14.48
+sku,SKU-AAR-006,Aarambh Apparel,48,12,25.0,Sufficient Sample,80,7,7,0,8.75,Sufficient Sample,-16.25,-65.0
+sku,SKU-AAR-007,Aarambh Apparel,38,6,15.79,Sufficient Sample,60,8,7,1,13.33,Sufficient Sample,-2.46,-15.56
+sku,SKU-AAR-008,Aarambh Apparel,45,10,22.22,Sufficient Sample,81,10,10,0,12.35,Sufficient Sample,-9.88,-44.44
+sku,SKU-KLW-001,KalaWeave,50,6,12.0,Sufficient Sample,72,23,17,6,31.94,Sufficient Sample,19.94,166.2
+sku,SKU-KLW-002,KalaWeave,56,8,14.29,Sufficient Sample,79,25,18,7,31.65,Sufficient Sample,17.36,121.52
+sku,SKU-KLW-003,KalaWeave,36,6,16.67,Sufficient Sample,63,9,9,0,14.29,Sufficient Sample,-2.38,-14.29
+sku,SKU-KLW-004,KalaWeave,45,7,15.56,Sufficient Sample,69,9,8,1,13.04,Sufficient Sample,-2.51,-16.15
+sku,SKU-KLW-005,KalaWeave,45,9,20.0,Sufficient Sample,69,6,6,0,8.7,Sufficient Sample,-11.3,-56.52
+sku,SKU-KLW-006,KalaWeave,51,7,13.73,Sufficient Sample,68,8,7,1,11.76,Sufficient Sample,-1.96,-14.29
+sku,SKU-KLW-007,KalaWeave,54,13,24.07,Sufficient Sample,82,12,10,2,14.63,Sufficient Sample,-9.44,-39.21
+sku,SKU-KLW-008,KalaWeave,47,8,17.02,Sufficient Sample,70,12,11,1,17.14,Sufficient Sample,0.12,0.71
+sku,SKU-MNC-001,MonsoonCraft,51,8,15.69,Sufficient Sample,68,13,12,1,19.12,Sufficient Sample,3.43,21.88
+sku,SKU-MNC-002,MonsoonCraft,43,5,11.63,Sufficient Sample,45,5,4,1,11.11,Sufficient Sample,-0.52,-4.44
+sku,SKU-MNC-003,MonsoonCraft,28,6,21.43,Insufficient Sample,54,10,9,1,18.52,Sufficient Sample,-2.91,-13.58
+sku,SKU-MNC-004,MonsoonCraft,34,2,5.88,Sufficient Sample,53,9,6,3,16.98,Sufficient Sample,11.1,188.68
+sku,SKU-MNC-005,MonsoonCraft,41,7,17.07,Sufficient Sample,44,6,4,2,13.64,Sufficient Sample,-3.44,-20.13
+sku,SKU-MNC-006,MonsoonCraft,35,7,20.0,Sufficient Sample,55,2,2,0,3.64,Sufficient Sample,-16.36,-81.82
+sku,SKU-MNC-007,MonsoonCraft,39,4,10.26,Sufficient Sample,45,4,4,0,8.89,Sufficient Sample,-1.37,-13.33
+sku,SKU-MNC-008,MonsoonCraft,45,6,13.33,Sufficient Sample,56,11,9,2,19.64,Sufficient Sample,6.31,47.32
+sku,SKU-NLM-001,NorthLoom,45,5,11.11,Sufficient Sample,67,11,10,1,16.42,Sufficient Sample,5.31,47.76
+sku,SKU-NLM-002,NorthLoom,43,5,11.63,Sufficient Sample,56,9,8,1,16.07,Sufficient Sample,4.44,38.21
+sku,SKU-NLM-003,NorthLoom,41,6,14.63,Sufficient Sample,60,10,10,0,16.67,Sufficient Sample,2.03,13.89
+sku,SKU-NLM-004,NorthLoom,42,4,9.52,Sufficient Sample,70,11,11,0,15.71,Sufficient Sample,6.19,65.0
+sku,SKU-NLM-005,NorthLoom,45,4,8.89,Sufficient Sample,61,5,4,1,8.2,Sufficient Sample,-0.69,-7.79
+sku,SKU-NLM-006,NorthLoom,37,3,8.11,Sufficient Sample,75,10,8,2,13.33,Sufficient Sample,5.23,64.44
+sku,SKU-NLM-007,NorthLoom,43,5,11.63,Sufficient Sample,57,10,10,0,17.54,Sufficient Sample,5.92,50.88
+sku,SKU-NLM-008,NorthLoom,47,6,12.77,Sufficient Sample,55,11,11,0,20.0,Sufficient Sample,7.23,56.67
+sku,SKU-PLF-001,PulseFit,30,2,6.67,Sufficient Sample,51,7,5,2,13.73,Sufficient Sample,7.06,105.88
+sku,SKU-PLF-002,PulseFit,38,5,13.16,Sufficient Sample,72,16,14,2,22.22,Sufficient Sample,9.06,68.89
+sku,SKU-PLF-003,PulseFit,36,5,13.89,Sufficient Sample,52,6,6,0,11.54,Sufficient Sample,-2.35,-16.92
+sku,SKU-PLF-004,PulseFit,38,1,2.63,Sufficient Sample,40,6,6,0,15.0,Sufficient Sample,12.37,470.0
+sku,SKU-PLF-005,PulseFit,33,4,12.12,Sufficient Sample,43,5,5,0,11.63,Sufficient Sample,-0.49,-4.07
+sku,SKU-PLF-006,PulseFit,45,5,11.11,Sufficient Sample,53,4,3,1,7.55,Sufficient Sample,-3.56,-32.08
+sku,SKU-PLF-007,PulseFit,30,4,13.33,Sufficient Sample,54,13,12,1,24.07,Sufficient Sample,10.74,80.56
+sku,SKU-PLF-008,PulseFit,26,3,11.54,Insufficient Sample,56,4,4,0,7.14,Sufficient Sample,-4.4,-38.1
+sku,SKU-SFD-001,SaffronDrape,39,8,20.51,Sufficient Sample,71,11,9,2,15.49,Sufficient Sample,-5.02,-24.47
+sku,SKU-SFD-002,SaffronDrape,39,4,10.26,Sufficient Sample,67,7,7,0,10.45,Sufficient Sample,0.19,1.87
+sku,SKU-SFD-003,SaffronDrape,48,9,18.75,Sufficient Sample,53,5,3,2,9.43,Sufficient Sample,-9.32,-49.69
+sku,SKU-SFD-004,SaffronDrape,48,9,18.75,Sufficient Sample,53,6,5,1,11.32,Sufficient Sample,-7.43,-39.62
+sku,SKU-SFD-005,SaffronDrape,47,8,17.02,Sufficient Sample,58,16,14,2,27.59,Sufficient Sample,10.56,62.07
+sku,SKU-SFD-006,SaffronDrape,42,7,16.67,Sufficient Sample,56,7,7,0,12.5,Sufficient Sample,-4.17,-25.0
+sku,SKU-SFD-007,SaffronDrape,41,2,4.88,Sufficient Sample,68,12,12,0,17.65,Sufficient Sample,12.77,261.76
+sku,SKU-SFD-008,SaffronDrape,37,9,24.32,Sufficient Sample,76,11,8,3,14.47,Sufficient Sample,-9.85,-40.5
+sku,SKU-SLS-001,SolStride,60,12,20.0,Sufficient Sample,95,22,20,2,23.16,Sufficient Sample,3.16,15.79
+sku,SKU-SLS-002,SolStride,53,9,16.98,Sufficient Sample,99,16,14,2,16.16,Sufficient Sample,-0.82,-4.83
+sku,SKU-SLS-003,SolStride,53,12,22.64,Sufficient Sample,95,15,14,1,15.79,Sufficient Sample,-6.85,-30.26
+sku,SKU-SLS-004,SolStride,66,7,10.61,Sufficient Sample,104,25,19,6,24.04,Sufficient Sample,13.43,126.65
+sku,SKU-SLS-005,SolStride,73,17,23.29,Sufficient Sample,87,17,14,3,19.54,Sufficient Sample,-3.75,-16.09
+sku,SKU-SLS-006,SolStride,53,8,15.09,Sufficient Sample,85,20,17,3,23.53,Sufficient Sample,8.44,55.88
+sku,SKU-SLS-007,SolStride,67,13,19.4,Sufficient Sample,88,15,14,1,17.05,Sufficient Sample,-2.36,-12.15
+sku,SKU-SLS-008,SolStride,50,7,14.0,Sufficient Sample,101,22,20,2,21.78,Sufficient Sample,7.78,55.59
+sku,SKU-TRL-001,TerraLuxe,28,5,17.86,Insufficient Sample,53,8,5,3,15.09,Sufficient Sample,-2.76,-15.47
+sku,SKU-TRL-002,TerraLuxe,28,4,14.29,Insufficient Sample,46,5,4,1,10.87,Sufficient Sample,-3.42,-23.91
+sku,SKU-TRL-003,TerraLuxe,30,6,20.0,Sufficient Sample,50,3,3,0,6.0,Sufficient Sample,-14.0,-70.0
+sku,SKU-TRL-004,TerraLuxe,32,3,9.38,Sufficient Sample,43,7,7,0,16.28,Sufficient Sample,6.9,73.64
+sku,SKU-TRL-005,TerraLuxe,27,3,11.11,Insufficient Sample,48,6,6,0,12.5,Sufficient Sample,1.39,12.5
+sku,SKU-TRL-006,TerraLuxe,29,2,6.9,Insufficient Sample,49,4,4,0,8.16,Sufficient Sample,1.27,18.37
+sku,SKU-TRL-007,TerraLuxe,29,4,13.79,Insufficient Sample,41,2,2,0,4.88,Sufficient Sample,-8.92,-64.63
+sku,SKU-TRL-008,TerraLuxe,31,4,12.9,Sufficient Sample,48,5,3,2,10.42,Sufficient Sample,-2.49,-19.27
+sku,SKU-UPB-001,UrbanPebble,31,6,19.35,Sufficient Sample,54,7,5,2,12.96,Sufficient Sample,-6.39,-33.02
+sku,SKU-UPB-002,UrbanPebble,43,6,13.95,Sufficient Sample,45,5,5,0,11.11,Sufficient Sample,-2.84,-20.37
+sku,SKU-UPB-003,UrbanPebble,42,5,11.9,Sufficient Sample,71,7,6,1,9.86,Sufficient Sample,-2.05,-17.18
+sku,SKU-UPB-004,UrbanPebble,39,8,20.51,Sufficient Sample,59,9,9,0,15.25,Sufficient Sample,-5.26,-25.64
+sku,SKU-UPB-005,UrbanPebble,44,6,13.64,Sufficient Sample,43,4,4,0,9.3,Sufficient Sample,-4.33,-31.78
+sku,SKU-UPB-006,UrbanPebble,26,3,11.54,Insufficient Sample,59,13,11,2,22.03,Sufficient Sample,10.5,90.96
+sku,SKU-UPB-007,UrbanPebble,33,6,18.18,Sufficient Sample,46,4,4,0,8.7,Sufficient Sample,-9.49,-52.17
+sku,SKU-UPB-008,UrbanPebble,37,1,2.7,Sufficient Sample,41,4,4,0,9.76,Sufficient Sample,7.05,260.98
+sku,SKU-VRT-001,VerveThread,55,10,18.18,Sufficient Sample,67,20,17,3,29.85,Sufficient Sample,11.67,64.18
+sku,SKU-VRT-002,VerveThread,62,9,14.52,Sufficient Sample,70,10,8,2,14.29,Sufficient Sample,-0.23,-1.59
+sku,SKU-VRT-003,VerveThread,45,5,11.11,Sufficient Sample,55,17,14,3,30.91,Sufficient Sample,19.8,178.18
+sku,SKU-VRT-004,VerveThread,46,2,4.35,Sufficient Sample,78,15,15,0,19.23,Sufficient Sample,14.88,342.31
+sku,SKU-VRT-005,VerveThread,44,5,11.36,Sufficient Sample,71,16,14,2,22.54,Sufficient Sample,11.17,98.31
+sku,SKU-VRT-006,VerveThread,44,4,9.09,Sufficient Sample,65,10,9,1,15.38,Sufficient Sample,6.29,69.23
+sku,SKU-VRT-007,VerveThread,48,6,12.5,Sufficient Sample,68,11,10,1,16.18,Sufficient Sample,3.68,29.41
+sku,SKU-VRT-008,VerveThread,46,3,6.52,Sufficient Sample,64,10,9,1,15.62,Sufficient Sample,9.1,139.58

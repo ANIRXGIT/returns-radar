@@ -1,0 +1,13 @@
+{
+    "measurement_window_days": 30,
+    "return_observation_window_days": "FROM_DATABASE_METADATA",
+    "wash_in_days": 0,
+    "minimum_pre_intervention_sample": 30,
+    "minimum_post_intervention_sample": 30,
+    "data_snapshot_date": "FROM_DATABASE_METADATA",
+    "require_approved_action": true,
+    "require_resolved_action": true,
+    "require_intervention_effective_date": true,
+    "exclude_immature_cohorts": true,
+    "benchmark_method": "comparable_pre_post_cohort_rate"
+}

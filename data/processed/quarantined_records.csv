@@ -1,0 +1,1 @@
+order_id,order_item_id,order_date,shipped_date,delivered_date,return_initiated_date,return_completed_date,brand,business_type,category,subcategory,style_id,sku,size,customer_id,customer_cohort,customer_return_band,city,pincode,payment_mode,warehouse_id,item_value,discount,delivery_status,return_status,return_reason,return_subreason,quantity,exclusion_reason

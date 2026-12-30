@@ -1,0 +1,7 @@
+week_start_date,week_end_date,days_in_baseline_window,is_partial_week,mature_delivered_items,returned_in_window,completed_returns_in_window,open_returns_in_window,weekly_cohort_return_rate_pct,sample_size_status
+2026-08-31,2026-09-06,3,True,98,21,21,0,21.43,Sufficient Sample
+2026-09-07,2026-09-13,7,False,723,105,96,9,14.52,Sufficient Sample
+2026-09-14,2026-09-20,7,False,638,89,80,9,13.95,Sufficient Sample
+2026-09-21,2026-09-27,7,False,749,106,94,12,14.15,Sufficient Sample
+2026-09-28,2026-10-04,7,False,694,118,106,12,17.0,Sufficient Sample
+2026-10-05,2026-10-11,5,True,536,70,64,6,13.06,Sufficient Sample

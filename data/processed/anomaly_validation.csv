@@ -1,0 +1,9 @@
+scenario_id,scenario_type,expected_dimension,expected_segment,expected_reason,detected,methods_triggered,observed_rate_pct,historical_benchmark_pct,diff_pp,z_score,priority,top_observed_reason,coverage_result
+A,Size/Fit Anomaly (SKU-level),brand_sku,Aarambh Apparel | SKU-AAR-001,Size/Fit,False,threshold,28.57,14.89,13.68,1.6602,Normal,Size/Fit,SIGNAL_ONLY_BELOW_PRIORITY
+A,Size/Fit Anomaly (SKU-level),brand_sku,Aarambh Apparel | SKU-AAR-002,Size/Fit,False,threshold,32.5,20.37,12.13,1.5405,Normal,Size/Fit,SIGNAL_ONLY_BELOW_PRIORITY
+A,Size/Fit Anomaly (SKU-level),brand_sku,Aarambh Apparel | SKU-AAR-003,Size/Fit,False,threshold,36.84,22.73,14.11,1.6018,Normal,Size/Fit,SIGNAL_ONLY_BELOW_PRIORITY
+B,Product Quality Anomaly (Warehouse-level),brand_warehouse,VerveThread | WH-BLR-02,Product Quality,True,"threshold, z_score",26.76,13.08,13.68,5.0761,Critical,Product Quality,DETECTED
+C,Image Mismatch Anomaly (SKU-level),brand_sku,KalaWeave | SKU-KLW-001,Image Mismatch,True,"threshold, z_score",31.94,12.0,19.94,2.5451,Watchlist,Image Mismatch,DETECTED
+C,Image Mismatch Anomaly (SKU-level),brand_sku,KalaWeave | SKU-KLW-002,Image Mismatch,True,"threshold, z_score",31.65,14.29,17.36,2.3124,Watchlist,Image Mismatch,DETECTED
+D,Geographic Anomaly (City-level),brand_city,SolStride | Jaipur,Damaged Product,True,"threshold, z_score",33.33,15.59,17.74,3.7781,High Priority,Other,DETECTED
+D,Geographic Anomaly (City-level),brand_city,SolStride | Lucknow,Damaged Product,True,"threshold, z_score",34.04,17.18,16.87,3.8329,High Priority,Other,DETECTED

@@ -1,0 +1,17 @@
+metric,value
+total_actions,89
+pending_approvals,89
+approved_actions,0
+resolved_actions,0
+eligible_interventions,0
+measured_interventions,0
+awaiting_approval,89
+awaiting_intervention,0
+awaiting_cohort_maturity,0
+insufficient_sample,0
+confounded_interventions,0
+observed_improvements,0
+observed_deteriorations,0
+weighted_pre_intervention_rate_pct,Unavailable
+weighted_post_intervention_rate_pct,Unavailable
+implementation_rate_pct,Unavailable

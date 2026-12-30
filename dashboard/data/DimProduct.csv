@@ -1,0 +1,81 @@
+sku_key,sku,style_id,category,subcategory,brand,business_type,brand_key,business_type_key
+1,SKU-AAR-001,STY-001,Apparel,Slim Fit Shirts,Aarambh Apparel,Private Label,1,3
+2,SKU-AAR-002,STY-001,Apparel,Slim Fit Shirts,Aarambh Apparel,Private Label,1,3
+3,SKU-AAR-003,STY-002,Apparel,Chino Trousers,Aarambh Apparel,Private Label,1,3
+4,SKU-AAR-004,STY-002,Apparel,Chino Trousers,Aarambh Apparel,Private Label,1,3
+5,SKU-AAR-005,STY-003,Apparel,Slim Fit Shirts,Aarambh Apparel,Private Label,1,3
+6,SKU-AAR-006,STY-003,Apparel,Slim Fit Shirts,Aarambh Apparel,Private Label,1,3
+7,SKU-AAR-007,STY-004,Apparel,Chino Trousers,Aarambh Apparel,Private Label,1,3
+8,SKU-AAR-008,STY-004,Apparel,Chino Trousers,Aarambh Apparel,Private Label,1,3
+9,SKU-KLW-001,STY-009,Ethnic Wear,Embroidered Kurtas,KalaWeave,Licensed Brand,2,1
+10,SKU-KLW-002,STY-009,Ethnic Wear,Embroidered Kurtas,KalaWeave,Licensed Brand,2,1
+11,SKU-KLW-003,STY-010,Ethnic Wear,Festive Sets,KalaWeave,Licensed Brand,2,1
+12,SKU-KLW-004,STY-010,Ethnic Wear,Festive Sets,KalaWeave,Licensed Brand,2,1
+13,SKU-KLW-005,STY-011,Ethnic Wear,Embroidered Kurtas,KalaWeave,Licensed Brand,2,1
+14,SKU-KLW-006,STY-011,Ethnic Wear,Embroidered Kurtas,KalaWeave,Licensed Brand,2,1
+15,SKU-KLW-007,STY-012,Ethnic Wear,Festive Sets,KalaWeave,Licensed Brand,2,1
+16,SKU-KLW-008,STY-012,Ethnic Wear,Festive Sets,KalaWeave,Licensed Brand,2,1
+17,SKU-MNC-001,STY-029,Outerwear,Hoodies,MonsoonCraft,Wholesale / Retail,3,4
+18,SKU-MNC-002,STY-029,Outerwear,Hoodies,MonsoonCraft,Wholesale / Retail,3,4
+19,SKU-MNC-003,STY-030,Outerwear,Light Jackets,MonsoonCraft,Wholesale / Retail,3,4
+20,SKU-MNC-004,STY-030,Outerwear,Light Jackets,MonsoonCraft,Wholesale / Retail,3,4
+21,SKU-MNC-005,STY-031,Outerwear,Hoodies,MonsoonCraft,Wholesale / Retail,3,4
+22,SKU-MNC-006,STY-031,Outerwear,Hoodies,MonsoonCraft,Wholesale / Retail,3,4
+23,SKU-MNC-007,STY-032,Outerwear,Light Jackets,MonsoonCraft,Wholesale / Retail,3,4
+24,SKU-MNC-008,STY-032,Outerwear,Light Jackets,MonsoonCraft,Wholesale / Retail,3,4
+25,SKU-NLM-001,STY-017,Apparel,Denim Jeans,NorthLoom,Private Label,4,3
+26,SKU-NLM-002,STY-017,Apparel,Denim Jeans,NorthLoom,Private Label,4,3
+27,SKU-NLM-003,STY-018,Apparel,Casual Shirts,NorthLoom,Private Label,4,3
+28,SKU-NLM-004,STY-018,Apparel,Casual Shirts,NorthLoom,Private Label,4,3
+29,SKU-NLM-005,STY-019,Apparel,Denim Jeans,NorthLoom,Private Label,4,3
+30,SKU-NLM-006,STY-019,Apparel,Denim Jeans,NorthLoom,Private Label,4,3
+31,SKU-NLM-007,STY-020,Apparel,Casual Shirts,NorthLoom,Private Label,4,3
+32,SKU-NLM-008,STY-020,Apparel,Casual Shirts,NorthLoom,Private Label,4,3
+33,SKU-PLF-001,STY-037,Activewear,Track Pants,PulseFit,Marketplace,5,2
+34,SKU-PLF-002,STY-037,Activewear,Track Pants,PulseFit,Marketplace,5,2
+35,SKU-PLF-003,STY-038,Activewear,Gym Tanks,PulseFit,Marketplace,5,2
+36,SKU-PLF-004,STY-038,Activewear,Gym Tanks,PulseFit,Marketplace,5,2
+37,SKU-PLF-005,STY-039,Activewear,Track Pants,PulseFit,Marketplace,5,2
+38,SKU-PLF-006,STY-039,Activewear,Track Pants,PulseFit,Marketplace,5,2
+39,SKU-PLF-007,STY-040,Activewear,Gym Tanks,PulseFit,Marketplace,5,2
+40,SKU-PLF-008,STY-040,Activewear,Gym Tanks,PulseFit,Marketplace,5,2
+41,SKU-SFD-001,STY-021,Ethnic Wear,Printed Sarees,SaffronDrape,Licensed Brand,6,1
+42,SKU-SFD-002,STY-021,Ethnic Wear,Printed Sarees,SaffronDrape,Licensed Brand,6,1
+43,SKU-SFD-003,STY-022,Ethnic Wear,Straight Kurtis,SaffronDrape,Licensed Brand,6,1
+44,SKU-SFD-004,STY-022,Ethnic Wear,Straight Kurtis,SaffronDrape,Licensed Brand,6,1
+45,SKU-SFD-005,STY-023,Ethnic Wear,Printed Sarees,SaffronDrape,Licensed Brand,6,1
+46,SKU-SFD-006,STY-023,Ethnic Wear,Printed Sarees,SaffronDrape,Licensed Brand,6,1
+47,SKU-SFD-007,STY-024,Ethnic Wear,Straight Kurtis,SaffronDrape,Licensed Brand,6,1
+48,SKU-SFD-008,STY-024,Ethnic Wear,Straight Kurtis,SaffronDrape,Licensed Brand,6,1
+49,SKU-SLS-001,STY-013,Footwear,Casual Sneakers,SolStride,Wholesale / Retail,7,4
+50,SKU-SLS-002,STY-013,Footwear,Casual Sneakers,SolStride,Wholesale / Retail,7,4
+51,SKU-SLS-003,STY-014,Footwear,Comfort Sandals,SolStride,Wholesale / Retail,7,4
+52,SKU-SLS-004,STY-014,Footwear,Comfort Sandals,SolStride,Wholesale / Retail,7,4
+53,SKU-SLS-005,STY-015,Footwear,Casual Sneakers,SolStride,Wholesale / Retail,7,4
+54,SKU-SLS-006,STY-015,Footwear,Casual Sneakers,SolStride,Wholesale / Retail,7,4
+55,SKU-SLS-007,STY-016,Footwear,Comfort Sandals,SolStride,Wholesale / Retail,7,4
+56,SKU-SLS-008,STY-016,Footwear,Comfort Sandals,SolStride,Wholesale / Retail,7,4
+57,SKU-TRL-001,STY-033,Accessories,Tote Bags,TerraLuxe,Private Label,8,3
+58,SKU-TRL-002,STY-033,Accessories,Tote Bags,TerraLuxe,Private Label,8,3
+59,SKU-TRL-003,STY-034,Accessories,Crossbody Bags,TerraLuxe,Private Label,8,3
+60,SKU-TRL-004,STY-034,Accessories,Crossbody Bags,TerraLuxe,Private Label,8,3
+61,SKU-TRL-005,STY-035,Accessories,Tote Bags,TerraLuxe,Private Label,8,3
+62,SKU-TRL-006,STY-035,Accessories,Tote Bags,TerraLuxe,Private Label,8,3
+63,SKU-TRL-007,STY-036,Accessories,Crossbody Bags,TerraLuxe,Private Label,8,3
+64,SKU-TRL-008,STY-036,Accessories,Crossbody Bags,TerraLuxe,Private Label,8,3
+65,SKU-UPB-001,STY-025,Kids Wear,Graphic Tees,UrbanPebble,Marketplace,9,2
+66,SKU-UPB-002,STY-025,Kids Wear,Graphic Tees,UrbanPebble,Marketplace,9,2
+67,SKU-UPB-003,STY-026,Kids Wear,Cotton Joggers,UrbanPebble,Marketplace,9,2
+68,SKU-UPB-004,STY-026,Kids Wear,Cotton Joggers,UrbanPebble,Marketplace,9,2
+69,SKU-UPB-005,STY-027,Kids Wear,Graphic Tees,UrbanPebble,Marketplace,9,2
+70,SKU-UPB-006,STY-027,Kids Wear,Graphic Tees,UrbanPebble,Marketplace,9,2
+71,SKU-UPB-007,STY-028,Kids Wear,Cotton Joggers,UrbanPebble,Marketplace,9,2
+72,SKU-UPB-008,STY-028,Kids Wear,Cotton Joggers,UrbanPebble,Marketplace,9,2
+73,SKU-VRT-001,STY-005,Activewear,Performance Tees,VerveThread,Marketplace,10,2
+74,SKU-VRT-002,STY-005,Activewear,Performance Tees,VerveThread,Marketplace,10,2
+75,SKU-VRT-003,STY-006,Activewear,Training Shorts,VerveThread,Marketplace,10,2
+76,SKU-VRT-004,STY-006,Activewear,Training Shorts,VerveThread,Marketplace,10,2
+77,SKU-VRT-005,STY-007,Activewear,Performance Tees,VerveThread,Marketplace,10,2
+78,SKU-VRT-006,STY-007,Activewear,Performance Tees,VerveThread,Marketplace,10,2
+79,SKU-VRT-007,STY-008,Activewear,Training Shorts,VerveThread,Marketplace,10,2
+80,SKU-VRT-008,STY-008,Activewear,Training Shorts,VerveThread,Marketplace,10,2

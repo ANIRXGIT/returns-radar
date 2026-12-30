@@ -1,0 +1,32 @@
+column_name,data_type,description,example_value
+order_id,string,Unique identifier for a customer order (may contain multiple order items).,ORD-000001
+order_item_id,string,Unique primary identifier for each individual order line item.,OI-000001
+order_date,date (YYYY-MM-DD),Date when the order was placed.,2026-11-24
+shipped_date,"date (YYYY-MM-DD, nullable)",Date when the item shipped; blank for pre-shipment cancellations.,2026-11-25
+delivered_date,"date (YYYY-MM-DD, nullable)",Date when the item was delivered; blank for Cancelled and RTO items.,2026-11-28
+return_initiated_date,"date (YYYY-MM-DD, nullable)",Date when the customer initiated a return; blank if not returned.,2026-12-01
+return_completed_date,"date (YYYY-MM-DD, nullable)",Date when the return completed and closed; blank for Return Initiated or non-returned items.,2026-12-08
+brand,string,"Synthetic, fictional brand name (not real Myntra brands).",NorthLoom
+business_type,string,"Commercial sourcing model (Private Label, Marketplace, Licensed Brand, Wholesale / Retail).",Private Label
+category,string,Top-level product category.,Apparel
+subcategory,string,Product subcategory within the top-level category.,Casual Shirts
+style_id,string,Product style identifier shared across SKU variants.,STY-020
+sku,string,Stock keeping unit identifier representing a style and variant.,SKU-NLM-008
+size,string,"Product size code (apparel, footwear UK sizing, kids age band, or One Size/Free Size).",XL
+customer_id,string,Anonymised synthetic customer identifier (CUST-XXXXX); contains no PII.,CUST-02941
+customer_cohort,string,Customer lifecycle segment (New or Repeat).,Repeat
+customer_return_band,string,"Synthetic historical return-propensity tier (Low, Medium, High).",Low
+city,string,Indian delivery city (12 synthetic-distribution cities).,Bengaluru
+pincode,string,6-digit delivery postal code corresponding to the city.,560038
+payment_mode,string,Payment method used for the order (Prepaid or COD).,Prepaid
+warehouse_id,string,Fulfillment warehouse identifier handling the order item.,WH-MUM-01
+item_value,float (INR),Gross line-item transaction value before discount (unit price x quantity; quantity=1 for MVP).,1399.0
+discount,float (INR),Discount amount applied to the line item (0 <= discount < item_value).,139.9
+delivery_status,string,"Fulfillment outcome (Delivered, Cancelled, or RTO).",Delivered
+return_status,string,"Return lifecycle status (Returned, Return Initiated, Not Returned, or Not Applicable). Keeps completed and initiated returns separate.",Returned
+return_reason,string (nullable),"Standardised 6-category return reason (Size/Fit, Product Quality, Image Mismatch, Wrong Product Delivered, Damaged Product, Other); blank for non-returned items.",Size/Fit
+return_reason_original,string (nullable),Original unmapped return reason preserved from data/raw/orders.csv; blank for non-returned items.,Size / Fit Issue
+return_subreason,string (nullable),Specific detailed explanation beneath return_reason_original; blank for non-returned items.,Inconsistent Size Chart
+quantity,integer,Number of units ordered for this line item (strictly 1 for MVP single-unit grain).,1
+is_eligible_delivered,boolean,True only when delivery_status is Delivered (excludes Cancelled and RTO from delivered eligibility).,True
+cohort_maturity_status,string,"30-day return observation maturity relative to DATA_AS_OF_DATE (2026-12-30): Mature, Immature, or Not Applicable for non-delivered items.",Mature

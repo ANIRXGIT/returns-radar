@@ -1,0 +1,9 @@
+{
+    "baseline_start_date": "AUTO",
+    "baseline_end_date": "2026-10-09",
+    "minimum_sample_size": 30,
+    "benchmark_method": "weighted_return_rate",
+    "peer_group_exclude_self": true,
+    "return_observation_window_days": "FROM_DATABASE_METADATA",
+    "baseline_refresh_policy": "recalculate_on_dataset_refresh"
+}

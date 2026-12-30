@@ -1,0 +1,42 @@
+{
+    "minimum_current_sample_size": 30,
+    "minimum_baseline_sample_size": 30,
+
+    "threshold_method": {
+        "minimum_rate_difference_pp": 3.0
+    },
+
+    "z_score_method": {
+        "watchlist": 2.0,
+        "high_priority": 3.0,
+        "critical": 4.0
+    },
+
+    "classification": {
+        "watchlist_difference_pp": 3.0,
+        "high_priority_difference_pp": 5.0,
+        "critical_difference_pp": 10.0,
+
+        "watchlist_minimum_sample": 30,
+        "high_priority_minimum_sample": 50,
+        "critical_minimum_sample": 100
+    },
+
+    "rolling_average": {
+        "window_days": 7,
+        "minimum_window_sample": 30
+    },
+
+    "period_comparison": {
+        "comparison_window_days": 14,
+        "minimum_sample_size": 30,
+        "minimum_rate_increase_pp": 3.0,
+        "minimum_relative_increase_pct": 20.0
+    },
+
+    "benchmark_method": "weighted_historical_return_rate",
+
+    "return_observation_window_days": "FROM_DATABASE_METADATA",
+
+    "baseline_source": "baseline_metrics.csv"
+}

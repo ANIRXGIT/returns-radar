@@ -1,0 +1,24 @@
+section,metric,value
+overall,total_recommendations,89
+overall,unique_issues_covered,89
+approval,Pending Review,89
+approval,Approved,0
+approval,Rejected,0
+approval,Deferred,0
+status,Proposed,89
+status,Open,0
+status,In Progress,0
+status,Blocked,0
+status,Resolved,0
+status,Cancelled,0
+kpi,implementation_rate_pct,Unavailable
+priority,Critical,2
+priority,High Priority,5
+priority,Watchlist,20
+priority,Normal,62
+functional_owner,Brand Management,39
+functional_owner,Quality Assurance,16
+functional_owner,Customer Experience,12
+functional_owner,Logistics Operations,10
+functional_owner,Catalogue Operations,7
+functional_owner,Warehouse Operations,5
