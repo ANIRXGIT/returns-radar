@@ -130,13 +130,35 @@ def test_no_overlapping_excess_return_sums_documented(tables: dict[str, pd.DataF
     assert "do not sum" in measures_doc.lower() or "never sum" in measures_doc.lower()
 
 
-# 14. No fabricated impact/intervention metrics
+# 14. No fabricated impact/intervention metrics + real PBIX/screenshot archive integrity
 def test_no_fabricated_impact_metrics() -> None:
+    import zipfile
+
     assert not (pdd.DASHBOARD_DATA_DIR / "FactInterventions.csv").exists()
     measures_doc = (PROJECT_ROOT / "docs" / "powerbi_measures.md").read_text(encoding="utf-8")
     assert "Awaiting Intervention Data" in measures_doc
-    # Ensure no PBIX file was fabricated
-    assert not (PROJECT_ROOT / "dashboard" / "Returns_Radar.pbix").exists()
+    pbix_path = PROJECT_ROOT / "dashboard" / "Returns_Radar.pbix"
+    assert pbix_path.exists() and pbix_path.stat().st_size > 100_000
+    with zipfile.ZipFile(pbix_path) as zf:
+        names = set(zf.namelist())
+    for required in (
+        "DataModel",
+        "DiagramLayout",
+        "Report/definition/report.json",
+        "Report/definition/pages/pages.json",
+        "Report/StaticResources/RegisteredResources/ReturnsRadarTheme.json",
+    ):
+        assert required in names, f"Missing PBIX entry: {required}"
+    shot_dir = PROJECT_ROOT / "dashboard" / "screenshots"
+    for shot in (
+        "executive_overview.png",
+        "brand_performance.png",
+        "root_cause_analysis.png",
+        "anomaly_issue_tracker.png",
+        "impact_tracking.png",
+    ):
+        sp = shot_dir / shot
+        assert sp.exists() and sp.read_bytes()[:8] == b"\x89PNG\r\n\x1a\n", f"Invalid PNG: {shot}"
 
 
 # 15. Reproducibility & upstream immutability

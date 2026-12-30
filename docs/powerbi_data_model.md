@@ -1,6 +1,6 @@
 # Power BI Semantic Data Model — Returns Radar
 
-*Status: Updated in Phase 12 — ready for Power BI Desktop import (actual `.pbix` authoring BLOCKED because Microsoft Power BI Desktop is not installed locally)*
+*Status: COMPLETE — implemented in `dashboard/Returns_Radar.pbix` (Microsoft Power BI Desktop `2.161.851.0`)*
 
 > **Synthetic Data Disclaimer:** All tables contain **synthetic, anonymised e-commerce data** — not actual Myntra data. No customer PII or fabricated intervention outcomes exist.
 
@@ -66,15 +66,15 @@ flowchart LR
 | `FactRootCauseIssues[issue_id]` | `FactRootCauseContributors[issue_id]` | 1 : * | Single (`Parent → Child`) | Active | Drill from canonical issue to contributors |
 | `FactRootCauseIssues[issue_id]` | `FactRootCauseEvidence[issue_id]` | 1 : * | Single (`Parent → Child`) | Active | Drill from canonical issue to evidence |
 | `FactRootCauseIssues[issue_id]` | `FactBusinessRecommendations[issue_id]` | 1 : * | Single (`Parent → Child`) | Active | Drill from canonical issue to actions |
-| `FactBusinessRecommendations[recommendation_id]` | `FactActions[recommendation_id]` | 1 : 1 | Single (`Rec → Action`) | Active | Map recommendation to tracked intervention |
-| `FactActions[action_id]` | `FactInterventionImpact[action_id]` | 1 : 1 | Single (`Action → Impact`) | Active | Join operational status to measured pre/post evaluation |
-| `FactRootCauseIssues[issue_id]` | `FactActionSummary[issue_id]` | 1 : 1 | Single (`Issue → Summary`) | Active | Avoid double-counting multi-action issues |
+| `FactBusinessRecommendations[recommendation_id]` | `FactActions[recommendation_id]` | 1 : 1 | Both *(TOM requires `bothDirections` on 1:1)* | Active | Map recommendation to tracked intervention |
+| `FactActions[action_id]` | `FactInterventionImpact[action_id]` | 1 : 1 | Both *(TOM requires `bothDirections` on 1:1)* | Active | Join operational status to measured pre/post evaluation |
+| `FactRootCauseIssues[issue_id]` | `FactActionSummary[issue_id]` | 1 : 1 | Both *(TOM requires `bothDirections` on 1:1)* | Active | Avoid double-counting multi-action issues |
 
 ## 4. Known Modeling Limitations & Safeguards
 
 - **Intentionally disconnected tables:** `FactBaselineMetrics`, `FactAnomalies`, `FactAnomalySignals`, and `FactImpactSummary` store heterogeneous grains (`platform`, `brand`, `sku`, `warehouse`, `city`, `pincode`, `category`, `business_type`, or summary metric rows) in a single label column. Linking them directly to `DimBrand` or `DimProduct` would create misleading cross-filters and risk accidental double-counting. Slice them via explicit `dimension` or `metric` filters instead.
 - **No direct duplicate link:** Do not activate both `FactRootCauseIssues → FactBusinessRecommendations → FactActions → FactInterventionImpact` and `FactRootCauseIssues → FactInterventionImpact` simultaneously (to avoid ambiguous filter paths); keep `FactActions[action_id] → FactInterventionImpact[action_id]` active and any `FactRootCauseIssues[issue_id] → FactInterventionImpact[issue_id]` link inactive or omitted.
-- **No bidirectional filtering or many-to-many joins:** All relationships propagate strictly single-direction (`1 → *`) to prevent ambiguous filter paths and transaction inflation.
+- **No many-to-many joins; `1:*` strictly single-direction:** All `12` `1:*` relationships propagate strictly single-direction (`1 → *`) to prevent ambiguous filter paths and transaction inflation. Power BI's Tabular Object Model (TOM) requires `bothDirections` on the `3` strict `1:1` relationships (`FactBusinessRecommendations ↔ FactActions`, `FactActions ↔ FactInterventionImpact`, `FactRootCauseIssues ↔ FactActionSummary`).
 - **Degenerate `size` attribute:** `size` resides on `FactOrderItems` rather than `DimProduct` because one SKU spans multiple order-item sizes.
 - **No overlapping excess-return sums:** `FactRootCauseContributors[positive_excess_returns]` may only be summed within a single `(issue_id, dimension)` partition.
 - **SQLite optional connectivity:** Power BI Desktop users can either load `dashboard/data/*.csv` directly (zero ODBC driver needed) or connect to `database/returns_radar.db` via a local SQLite ODBC driver.

@@ -41,7 +41,7 @@ Unmonitored increases in e-commerce product returns erode net revenue, inflate r
 | Testing | `pytest 9.2.0` (`136/136` passing) |
 | Spreadsheets | `openpyxl 3.1.5`, Microsoft Excel |
 | Database & Querying | SQL, SQLite `3.45.3` |
-| Business Intelligence | Microsoft Power BI Desktop *(data package, theme & DAX ready; `.pbix` blocked locally)* |
+| Business Intelligence | Microsoft Power BI Desktop `2.161.851.0` (`dashboard/Returns_Radar.pbix` + `5` screenshots) |
 | Version Control | Git (`2.55.0.windows.4`) |
 
 *(See [reports/phase_01_environment_report.md](reports/phase_01_environment_report.md) and [reports/final_project_audit.md](reports/final_project_audit.md) for environment verification.)*
@@ -127,7 +127,7 @@ Full step-by-step execution order, safe re-run rules, checksum checks, and recov
 ## Development Status
 
 - **Phases 01–09:** Complete
-- **Phase 10 (Power BI Dashboard Development):** `19` curated CSVs (incl. action & impact tables), theme, semantic model, and DAX library Complete; **`.pbix` and `5` screenshots `BLOCKED`** pending Microsoft Power BI Desktop.
+- **Phase 10 (Power BI Dashboard Development):** **`COMPLETE`** — [dashboard/Returns_Radar.pbix](dashboard/Returns_Radar.pbix) (`19` tables, `15` relationships, `44` live DAX measures, custom theme, `5` pages) and all `5` verified screenshots in `dashboard/screenshots/`.
 - **Phase 11 (Brand Intervention and Action Tracker):** Complete — `89` proposed actions (`45` cols) awaiting human review (`Implementation Rate: Unavailable`).
 - **Phase 12 (Intervention Impact Measurement):** Complete — engine, config, tracker sync, Power BI impact tables, and tests built; actual impact outcomes remain **`UNAVAILABLE`** (`0` approved/resolved actions).
 - **Phase 13 (Final Integration, QA & Audit):** Complete — **`136/136` pytest passing**, `0` discrepancies. See [reports/final_project_audit.md](reports/final_project_audit.md) and [reports/project_status.md](reports/project_status.md).
@@ -137,7 +137,7 @@ Full step-by-step execution order, safe re-run rules, checksum checks, and recov
 - **Synthetic data:** Does not represent actual Myntra data, real retail seasonality, exchanges, or partial refunds.
 - **Statistical & baseline limits:** `36`-day clean historical baseline (`2026-09-04`–`2026-10-09`), sparse SKU baselines (`8/80` `< 30` items), normal-approximation limits, and no FDR adjustment across `11` overlapping dimensions.
 - **Non-causal analysis:** Root causes remain `Unverified` without independent operational evidence; pre/post comparisons are descriptive only.
-- **External blockers:** Power BI Desktop is not installed locally (no `.pbix` or screenshots yet), and no interventions have been executed/completed yet (`Implementation Rate` and pre/post rates are `Unavailable`).
+- **External limits:** No interventions have been approved/completed yet (`Implementation Rate` and pre/post rates honestly display `"Unavailable"` / `"Awaiting Intervention Data"`). Refreshing CSVs on another machine requires updating the Power Query `DataFolder` parameter.
 
 ## Impact Measurement Overview (Phase 12)
 
@@ -155,21 +155,35 @@ Full step-by-step execution order, safe re-run rules, checksum checks, and recov
 
 ## Power BI Dashboard Overview
 
-| Page | Purpose | Status |
-| --- | --- | --- |
-| `01 - Executive Overview` | KPI cards, daily initiation activity, monthly cohort trend, top brands, reason & priority breakdown | Design, data & DAX ready (PBIX blocked) |
-| `02 - Brand Performance` | Brand matrix vs historical baseline, business-type breakdown, sample-size indicators | Design, data & DAX ready (PBIX blocked) |
-| `03 - Root Cause Analysis` | SKU/style/size excess returns, standardised/original/subreason, geography, warehouse, customer, payment | Design, data & DAX ready (PBIX blocked) |
-| `04 - Anomaly and Issue Tracker` | Canonical issue register (`124` issues), priority, signals, evidence strength, functional owners | Design, data & DAX ready (PBIX blocked) |
-| `05 - Impact Tracking` | Action tracking + Phase 12 impact measures (`"Awaiting Intervention Data"` / `"Unavailable"` until completed) | Design, data & DAX ready (PBIX blocked) |
+| Page | Purpose | Screenshot | Status |
+| --- | --- | --- | --- |
+| `01 - Executive Overview` | KPI cards (`6,981` orders, `15.86%` rate), daily initiation activity, monthly cohort trend, top brands, reason & priority breakdown | [executive_overview.png](dashboard/screenshots/executive_overview.png) | Complete |
+| `02 - Brand Performance` | Brand matrix vs `14.81%` historical baseline (`+1.05 pp`, `+89.0` excess), 7d rolling trend, business-type breakdown | [brand_performance.png](dashboard/screenshots/brand_performance.png) | Complete |
+| `03 - Root Cause Analysis` | Anti-double-counting excess guard, original/subreason reasons (`Late Delivery / Logistics`), city, warehouse, customer band, COD vs Prepaid | [root_cause_analysis.png](dashboard/screenshots/root_cause_analysis.png) | Complete |
+| `04 - Anomaly and Issue Tracker` | Canonical issue register (`124` issues), priority, dimension, brand, evidence strength, functional owners | [anomaly_issue_tracker.png](dashboard/screenshots/anomaly_issue_tracker.png) | Complete |
+| `05 - Impact Tracking` | Live action register (`89` `Pending Review`) + honest `"Awaiting Intervention Data"` / `"Unavailable"` cards | [impact_tracking.png](dashboard/screenshots/impact_tracking.png) | Complete |
 
-### Opening & Configuring in Power BI Desktop
+### Dashboard Screenshots
 
-1. Install **Microsoft Power BI Desktop**.
-2. Open Power BI Desktop → **Get Data → Text/CSV** and import all `19` CSV files from `dashboard/data/` *(15 Phase 10 tables + `FactActions`, `FactActionSummary`, `FactInterventionImpact`, `FactImpactSummary`; or optionally connect to `database/returns_radar.db` via a local SQLite ODBC driver)*.
-3. Apply theme: **View → Themes → Browse for themes → `dashboard/returns_radar_theme.json`**.
-4. Configure single-direction `1:*` relationships per [docs/powerbi_data_model.md](docs/powerbi_data_model.md).
-5. Add measures from [docs/powerbi_measures.md](docs/powerbi_measures.md).
-6. Save as `dashboard/Returns_Radar.pbix` and capture the 5 screenshots into `dashboard/screenshots/` (`executive_overview.png`, `brand_performance.png`, `root_cause_analysis.png`, `anomaly_issue_tracker.png`, `impact_tracking.png`).
+#### 01 — Executive Overview
+![Executive Overview](dashboard/screenshots/executive_overview.png)
+
+#### 02 — Brand Performance Monitor
+![Brand Performance Monitor](dashboard/screenshots/brand_performance.png)
+
+#### 03 — Root Cause Analysis
+![Root Cause Analysis](dashboard/screenshots/root_cause_analysis.png)
+
+#### 04 — Anomaly and Issue Tracker
+![Anomaly and Issue Tracker](dashboard/screenshots/anomaly_issue_tracker.png)
+
+#### 05 — Impact Tracking
+![Impact Tracking](dashboard/screenshots/impact_tracking.png)
+
+### Opening `dashboard/Returns_Radar.pbix`
+
+1. Open [dashboard/Returns_Radar.pbix](dashboard/Returns_Radar.pbix) directly in **Microsoft Power BI Desktop** (`2.161.851.0` or later). The embedded VertiPaq cache renders all `5` pages immediately without requiring a refresh.
+2. To refresh against updated CSVs on another machine, open **Transform data → Edit parameters** and set `DataFolder` to your local `dashboard/data` directory, then click **Refresh**.
+3. Model specification and measure definitions are documented in [docs/powerbi_data_model.md](docs/powerbi_data_model.md), [docs/powerbi_measures.md](docs/powerbi_measures.md), and [reports/powerbi_dashboard_report.md](reports/powerbi_dashboard_report.md).
 
 *No analytical claims represent actual Myntra data — all datasets are synthetic and anonymised.*

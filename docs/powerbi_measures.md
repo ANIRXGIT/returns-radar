@@ -1,6 +1,6 @@
 # Power BI DAX Measure Library — Returns Radar
 
-*Status: Updated in Phase 12 — ready for Power BI Desktop import (actual `.pbix` authoring BLOCKED because Microsoft Power BI Desktop is not installed locally)*
+*Status: COMPLETE — all `44` live DAX measures (`34` analytical + `10` Page 5 action/impact) implemented in `dashboard/Returns_Radar.pbix` (Microsoft Power BI Desktop `2.161.851.0`)*
 
 > **Governance Rule:** Every DAX measure below implements the **exact same definitions** as `sql/analytical_views.sql` and `src/metrics.py`. Cohort return rates use ONLY `Mature` eligible delivered items within the 30-day observation window (`returned_in_30d_flag`). **Do not sum** excess returns across overlapping dimensions (`brand`, `sku`, `warehouse`, `city`).
 
